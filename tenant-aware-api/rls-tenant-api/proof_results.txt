@@ -1,0 +1,26 @@
+=== 0. All rows in the table (admin/superuser, RLS bypassed) ===
+   (1, 'A - Q1 Budget', 1)
+   (2, 'A - Hiring Plan', 1)
+   (3, 'B - Merger Notes', 2)
+   (4, 'B - Salary Bands', 2)
+
+=== TenantA (tenant_id=1) ===
+1. SELECT * FROM documents  (tenant filter FORGOTTEN) -> 2 rows
+   (1, 'A - Q1 Budget', 1)
+   (2, 'A - Hiring Plan', 1)
+2. SELECT by id of a TenantB document (id=3) -> []
+3. SELECT count(*) FROM documents -> 2
+4. INSERT row for TenantB -> blocked: new row violates row-level security policy for table "documents"
+
+=== TenantB (tenant_id=2) ===
+1. SELECT * FROM documents  (tenant filter FORGOTTEN) -> 2 rows
+   (3, 'B - Merger Notes', 2)
+   (4, 'B - Salary Bands', 2)
+2. SELECT by id of a TenantA document (id=1) -> []
+3. SELECT count(*) FROM documents -> 2
+4. INSERT row for TenantA -> blocked: new row violates row-level security policy for table "documents"
+
+=== 5. Request that forgot SET LOCAL (no tenant set) ===
+   blocked (fails closed): invalid input syntax for type integer: ""
+
+RLS PROOF PASSED for both tenants
