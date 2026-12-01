@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pyjwt
+bcrypt
+python-dotenv
+python-multipart
+httpx
+httpx2
