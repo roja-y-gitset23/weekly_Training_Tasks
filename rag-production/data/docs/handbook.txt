@@ -1,0 +1,11 @@
+Acme Corp Employee Handbook
+
+Leave policy: Full-time employees receive 24 days of paid annual leave per year. Up to 5 unused days can be carried over to the next year.
+
+Remote work: Employees may work remotely up to 3 days per week with manager approval. Core working hours are 10:00 to 16:00 local time.
+
+Expenses: Expense claims must be submitted within 30 days of purchase with receipts attached. Claims above 500 USD need director approval.
+
+IT security: Passwords must be at least 12 characters long and changed every 90 days. All laptops must use full disk encryption.
+
+IT support: The IT helpdesk can be reached at helpdesk@acme.example and responds within 4 business hours.
