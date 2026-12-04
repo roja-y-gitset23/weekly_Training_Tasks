@@ -1,0 +1,6 @@
+api-1  | 2026-12-04T12:48:25.012880201Z INFO:     Started server process [1]
+api-1  | 2026-12-04T12:48:25.012967601Z INFO:     Waiting for application startup.
+api-1  | 2026-12-04T12:48:25.013050101Z INFO:     Application startup complete.
+api-1  | 2026-12-04T12:48:25.013709801Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+api-1  | 2026-12-04T12:48:27.688720381Z INFO:     127.0.0.1:35406 - "GET /health HTTP/1.1" 200 OK
+api-1  | 2026-12-04T12:48:28.960409653Z INFO:     172.23.0.1:33040 - "GET /health HTTP/1.1" 200 OK
