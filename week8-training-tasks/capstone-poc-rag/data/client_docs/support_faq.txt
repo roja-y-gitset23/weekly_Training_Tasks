@@ -1,0 +1,20 @@
+Acme Cloud Support FAQ
+
+How do I reset my password?
+Go to Settings, then Security, then Reset Password. The reset link expires after 30 minutes.
+
+What happens after too many failed logins?
+After 5 failed login attempts the account is locked for 15 minutes.
+
+How do I export my data?
+Go to Settings, then Data, then Export. You can choose CSV or JSON.
+The export file is ready within 24 hours.
+
+How do I cancel my subscription?
+Go to Billing, then Cancel Subscription. Access continues until the end of the paid billing period.
+
+How do I change my plan?
+Upgrades take effect immediately. Downgrades take effect at the start of the next billing cycle.
+
+What are the support hours?
+Support is available Monday to Friday, 9 am to 6 pm IST, through the Support Portal and email.
