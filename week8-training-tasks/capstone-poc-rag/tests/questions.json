@@ -1,0 +1,52 @@
+[
+  {
+    "q": "Can I get a full refund on an annual plan if I ask within 30 days?",
+    "expected": "Yes, full refund within 30 days of purchase",
+    "in_docs": true
+  },
+  {
+    "q": "How much refund do I get on an annual plan after 45 days?",
+    "expected": "Prorated for unused full months (day 31 to 90)",
+    "in_docs": true
+  },
+  {
+    "q": "How long does a refund take to reach me?",
+    "expected": "5 to 7 business days to the original payment method",
+    "in_docs": true
+  },
+  {
+    "q": "How many users and how much storage does the Pro plan include?",
+    "expected": "15 users and 100 GB",
+    "in_docs": true
+  },
+  {
+    "q": "What uptime does Acme Cloud commit to for the Enterprise plan?",
+    "expected": "99.95 percent",
+    "in_docs": true
+  },
+  {
+    "q": "What service credit do I get if uptime drops below 99.0 percent?",
+    "expected": "25 percent of the monthly fee",
+    "in_docs": true
+  },
+  {
+    "q": "How long is the password reset link valid?",
+    "expected": "30 minutes",
+    "in_docs": true
+  },
+  {
+    "q": "How quickly will Acme Cloud tell me about a data breach?",
+    "expected": "Within 72 hours",
+    "in_docs": true
+  },
+  {
+    "q": "Does Acme Cloud offer a lifetime license?",
+    "expected": "I don't know (not in documents)",
+    "in_docs": false
+  },
+  {
+    "q": "Who is the CEO of Acme Cloud?",
+    "expected": "I don't know (not in documents)",
+    "in_docs": false
+  }
+]
