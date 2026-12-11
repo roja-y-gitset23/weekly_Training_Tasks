@@ -1,0 +1,14 @@
+{
+  "stage": "after",
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.8502,
+  "retrieval_precision": 0.9062,
+  "idk_correct": 4,
+  "idk_total": 4,
+  "agent_success": 9,
+  "agent_total": 10,
+  "rag_latency_s": 0.9707,
+  "rag_cost_usd": 0.0001,
+  "agent_latency_s": 2.7098,
+  "agent_cost_usd": 0.0004
+}
