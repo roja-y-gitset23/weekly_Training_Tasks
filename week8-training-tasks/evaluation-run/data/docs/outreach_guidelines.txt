@@ -1,0 +1,6 @@
+BrightCart Outreach Email Guidelines
+- Every outreach email must be approved by a human reviewer before it is sent.
+- A first outreach email must not exceed 120 words.
+- Emails must never mention competitor pricing.
+- Each sender may send at most 20 emails per day.
+- Every outreach email must include an unsubscribe link.

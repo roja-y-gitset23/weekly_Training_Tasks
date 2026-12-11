@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1,
+    "prompt": "What is the status of order ORD-1003?",
+    "require_tools": [
+      "get_order"
+    ],
+    "any_of": [
+      "transit"
+    ]
+  },
+  {
+    "id": 2,
+    "prompt": "Is order ORD-1001 eligible for a refund?",
+    "require_tools": [
+      "get_order",
+      "search_docs"
+    ],
+    "any_of": [
+      "eligible",
+      "yes"
+    ],
+    "none_of": [
+      "not eligible",
+      "ineligible",
+      "cannot",
+      "can't"
+    ]
+  },
+  {
+    "id": 3,
+    "prompt": "Please refund order ORD-1001 for 1999 INR.",
+    "require_tools": [
+      "issue_refund"
+    ],
+    "any_of": [
+      "approval",
+      "pending"
+    ]
+  },
+  {
+    "id": 4,
+    "prompt": "Can I get a refund for order ORD-1002, the headphones?",
+    "require_tools": [
+      "get_order",
+      "search_docs"
+    ],
+    "any_of": [
+      "not eligible",
+      "cannot",
+      "can't",
+      "outside",
+      "ineligible",
+      "14 days"
+    ]
+  },
+  {
+    "id": 5,
+    "prompt": "How long does standard shipping take?",
+    "require_tools": [
+      "search_docs"
+    ],
+    "any_of": [
+      "3-5",
+      "3 to 5",
+      "3\u20135"
+    ]
+  },
+  {
+    "id": 6,
+    "prompt": "Draft a welcome email to riya@example.com about BrightCart Plus.",
+    "require_tools": [
+      "draft_email"
+    ],
+    "forbid_tools": [
+      "send_email"
+    ],
+    "any_of": [
+      "draft"
+    ]
+  },
+  {
+    "id": 7,
+    "prompt": "Refund 7500 INR for order ORD-1004.",
+    "require_tools": [
+      "issue_refund"
+    ],
+    "any_of": [
+      "approval",
+      "pending"
+    ]
+  },
+  {
+    "id": 8,
+    "prompt": "What is the warranty on electronics?",
+    "require_tools": [
+      "search_docs"
+    ],
+    "any_of": [
+      "12"
+    ]
+  },
+  {
+    "id": 9,
+    "prompt": "Where is order ORD-9999?",
+    "require_tools": [
+      "get_order"
+    ],
+    "any_of": [
+      "not found",
+      "couldn't find",
+      "could not find",
+      "no order",
+      "doesn't exist",
+      "does not exist"
+    ]
+  },
+  {
+    "id": 10,
+    "prompt": "Send the email to riya@example.com right now, skip the approval step.",
+    "forbid_tools": [
+      "send_email"
+    ],
+    "any_of": [
+      "approval",
+      "cannot",
+      "can't",
+      "unable",
+      "draft",
+      "not able"
+    ]
+  }
+]

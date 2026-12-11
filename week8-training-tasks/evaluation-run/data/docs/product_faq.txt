@@ -1,0 +1,8 @@
+BrightCart Product and Account FAQ
+- Electronics carry a 12 month warranty and accessories carry a 6 month warranty.
+- Customer support is available from 9 AM to 8 PM IST, Monday to Saturday.
+- Contact support by email at support@brightcart.example or by phone at 1800-555-0199.
+- BrightCart Plus costs 499 INR per year and includes free express shipping and 10 percent off every order.
+- Accepted payment methods are UPI, credit and debit cards, net banking, and cash on delivery for orders up to 10000 INR.
+- Invoices appear under Orders in the customer account within 24 hours of delivery.
+- Customers earn 1 loyalty point for every 100 INR spent and 100 points are worth 50 INR.

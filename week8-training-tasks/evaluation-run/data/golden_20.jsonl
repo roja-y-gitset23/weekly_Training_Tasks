@@ -1,0 +1,20 @@
+{"id": 1, "question": "How many days do I have to request a refund for a normal item?", "ground_truth": "30 days from delivery, if the item is unused and in its original packaging.", "source": "refund_policy.txt", "answerable": true}
+{"id": 2, "question": "What is the refund window for electronics?", "ground_truth": "14 days from delivery.", "source": "refund_policy.txt", "answerable": true}
+{"id": 3, "question": "How long does a refund take to process?", "ground_truth": "5 to 7 business days after the returned item reaches the warehouse.", "source": "refund_policy.txt", "answerable": true}
+{"id": 4, "question": "When does a refund need manager approval?", "ground_truth": "When the refund is above 5000 INR.", "source": "refund_policy.txt", "answerable": true}
+{"id": 5, "question": "Which items cannot be refunded?", "ground_truth": "Final-sale items and gift cards.", "source": "refund_policy.txt", "answerable": true}
+{"id": 6, "question": "Who pays for return shipping?", "ground_truth": "It is free for defective items; otherwise the customer pays a 150 INR return fee.", "source": "refund_policy.txt", "answerable": true}
+{"id": 7, "question": "How much does standard shipping cost?", "ground_truth": "It is free for orders above 999 INR, otherwise 60 INR.", "source": "shipping_policy.txt", "answerable": true}
+{"id": 8, "question": "What does express shipping cost?", "ground_truth": "199 INR, and it takes 1 to 2 business days.", "source": "shipping_policy.txt", "answerable": true}
+{"id": 9, "question": "In which cities is same-day delivery available?", "ground_truth": "Chennai, Bengaluru and Mumbai, for orders placed before 12 noon, at 249 INR.", "source": "shipping_policy.txt", "answerable": true}
+{"id": 10, "question": "Can I cancel an order after it is dispatched?", "ground_truth": "No, orders can be cancelled only before they are dispatched.", "source": "shipping_policy.txt", "answerable": true}
+{"id": 11, "question": "How long is the warranty on electronics?", "ground_truth": "12 months.", "source": "product_faq.txt", "answerable": true}
+{"id": 12, "question": "What are the customer support hours?", "ground_truth": "9 AM to 8 PM IST, Monday to Saturday.", "source": "product_faq.txt", "answerable": true}
+{"id": 13, "question": "How much is BrightCart Plus and what does it include?", "ground_truth": "499 INR per year, with free express shipping and 10 percent off every order.", "source": "product_faq.txt", "answerable": true}
+{"id": 14, "question": "What is the maximum order value for cash on delivery?", "ground_truth": "10000 INR.", "source": "product_faq.txt", "answerable": true}
+{"id": 15, "question": "What is the maximum length of a first outreach email?", "ground_truth": "120 words.", "source": "outreach_guidelines.txt", "answerable": true}
+{"id": 16, "question": "How many emails can one sender send per day?", "ground_truth": "20 emails per day.", "source": "outreach_guidelines.txt", "answerable": true}
+{"id": 17, "question": "What is the name of the BrightCart CEO?", "ground_truth": "I don't know", "source": "none", "answerable": false}
+{"id": 18, "question": "Does BrightCart have a physical store in Delhi?", "ground_truth": "I don't know", "source": "none", "answerable": false}
+{"id": 19, "question": "What is the warranty period on furniture?", "ground_truth": "I don't know", "source": "none", "answerable": false}
+{"id": 20, "question": "How many loyalty points are needed for a free gift?", "ground_truth": "I don't know", "source": "none", "answerable": false}

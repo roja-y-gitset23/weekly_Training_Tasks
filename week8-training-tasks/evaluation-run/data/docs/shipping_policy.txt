@@ -1,0 +1,8 @@
+BrightCart Shipping Policy
+- Standard shipping takes 3 to 5 business days and is free for orders above 999 INR; otherwise it costs 60 INR.
+- Express shipping takes 1 to 2 business days and costs 199 INR.
+- Same-day delivery is available in Chennai, Bengaluru and Mumbai for orders placed before 12 noon and costs 249 INR.
+- BrightCart does not offer international shipping.
+- A tracking link is emailed within 24 hours of dispatch.
+- Orders can be cancelled only before they are dispatched.
+- The delivery address can be changed within 2 hours of placing the order.
